@@ -1,6 +1,7 @@
 The ACB has 32 digital pins, D0-D31. Most of these pins have a secondary function, besides GPIO. Each pin has internal pull up and pull down resistors that can be enabled or disabled.
 By default all pins act as digital inputs without internal pullups.
 
+## Setting up the Digital Pinmodes
 <b><i>The mode of a pin can be set using:</b></i><br>
 	 <b>SET PINMODE Dn m</b><br>
 
