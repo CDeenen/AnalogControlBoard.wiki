@@ -13,14 +13,14 @@ Using the J1 jumper, the EEPROM can be bypassed, setting all the settings to the
 The default settings are:
 
 | Setting  | Default |
-| ------------- | ------------- |
-| Baud rate	        | 115200| 
-| Input oversampling	| Off| 
-| Input span	        | ±10V| 
-| Output span	        | ±10V| 
-| Startup output	| 0V| 
+| -------------         | -------------|
+| Baud rate	        | 115200       | 
+| Input oversampling	| Off          | 
+| Input span	        | ±10V         | 
+| Output span	        | ±10V         | 
+| Startup output	| 0V           | 
 | Input calibration	| a=1, b=1, c=0| 
 | Output calibration	| a=1, b=1, c=0| 
-| Digital pins	| Output, LOW| 
-| Auto update	| Off| 
-| Emergency stop	| Off| 
+| Digital pins	        | Output, LOW  | 
+| Auto update	        | Off          | 
+| Emergency stop	| Off          | 
