@@ -1,10 +1,10 @@
 The EEPROM can be used to save all the settings of the ACB. It will take a ‘snapshot’ of all current settings, and apply these settings when the ACB is powered up. So if, for instance, AO0 is at 10V at the moment the EEPROM is saved, AO0 will be 10V whenever you start up the ACB.
 
-<b>All settings can be saved to EEPROM using:
-	 SET EEPROM SAVE
+<b>All settings can be saved to EEPROM using:<br>
+	 SET EEPROM SAVE<br><br>
 
-All settings can be reset to their EEPROM values using:
-	 GET EEPROM LOAD</b>
+All settings can be reset to their EEPROM values using:<br>
+	 GET EEPROM LOAD</b><br><br>
 
 Saving and loading the EEPROM can take a few seconds. The ACB will return ‘OK\n’ once it is done.
 
@@ -19,13 +19,13 @@ The default settings are:
 
 
 Setting	Default
-Baud rate	115200
-Input oversampling	Off
-Input span	±10V
-Output span	±10V
-Startup output	0V
-Input calibration	a=1, b=1, c=0
-Output calibration	a=1, b=1, c=0
-Digital pins	Output, LOW
-Auto update	Off
-Emergency stop	Off
+| Baud rate	        | 115200| 
+| Input oversampling	| Off| 
+| Input span	        | ±10V| 
+| Output span	        | ±10V| 
+| Startup output	| 0V| 
+| Input calibration	| a=1, b=1, c=0| 
+| Output calibration	| a=1, b=1, c=0| 
+| Digital pins	| Output, LOW| 
+| Auto update	| Off| 
+| Emergency stop	| Off| 
