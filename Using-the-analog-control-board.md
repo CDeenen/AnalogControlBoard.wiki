@@ -17,8 +17,12 @@
 # Reading and Writing Data
 
 # Labview Library
+Not available atm
 
-# Optional Components
+# Communicating with External Components
+[Serial busses on the ACB](https://github.com/CDeenen/AnalogControlBoard/wiki/Serial-Busses)<br>
+[Using UART ports](https://github.com/CDeenen/AnalogControlBoard/wiki/Using-UART-Ports)<br>
+[Using a BME280 environmental sensor](https://github.com/CDeenen/AnalogControlBoard/wiki/BME280-Environmental-Sensor)
 
 # Fabrication
 
