@@ -2,6 +2,7 @@ Using interrupts, an input will be monitored for an input change. For digital in
 
 Currently, all interrupts are handled by software. There are hardware interrupts on pins D12 and D13, but they are not used.
 
+## Setting up the Interrupt Inputs
 <b><i>To set a digital input as interrupt:</b></i><br>
 	<b>SET INT Dn m</b><br>
 <b><i>To get the interrupt mode of a digital input:</b></i><br>
@@ -20,7 +21,6 @@ Currently, all interrupts are handled by software. There are hardware interrupts
 |2	|Rising edge	|
 |3	|Falling edge	|
 	
-
 <b><i>To set an analog input as interrupt:</b></i><br>
 	<b>SET INT AIn m s r</b><br>
 <b><i>To get the interrupt mode of an analog input:</b></i><br>
