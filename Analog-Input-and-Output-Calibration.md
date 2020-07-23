@@ -27,7 +27,7 @@ Where x is the original value (input read by ADC or output set by user), result 
 <b>ch</b> is the channel <br>
 <b>A</b> and <b>B</b> are the calibration values.
 
-# Calibration procedure
+## Calibration procedure
 To perform a calibration procedure, you need to gather known values. For example, if you use an analog input to measure the output of a current to voltage converter you need to either measure the current using a multimeter, rely on data found in the datasheet or manual of the converter or use some other method to find out the current.<br>
 We'll be using analog input 0 for this example.<br>
 1. Reset the calibration values to their default value: <b>SET CAL AI0 1 0</b>
