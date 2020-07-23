@@ -3,7 +3,7 @@ The EEPROM can be used to save all the settings of the ACB. It will take a ‘sn
 <b>All settings can be saved to EEPROM using:<br>
 	 SET EEPROM SAVE<br><br>
 
-All settings can be reset to their EEPROM values using:<br>
+<b>All settings can be reset to their EEPROM values using:<br>
 	 GET EEPROM LOAD</b><br><br>
 
 Saving and loading the EEPROM can take a few seconds. The ACB will return ‘OK\n’ once it is done.
