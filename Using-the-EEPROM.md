@@ -14,11 +14,6 @@ The default settings are:
 
 | Setting  | Default |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
-
-Setting	Default
 | Baud rate	        | 115200| 
 | Input oversampling	| Off| 
 | Input span	        | ±10V| 
