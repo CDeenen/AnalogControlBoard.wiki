@@ -8,16 +8,21 @@ Calibration follows the following formula:<br>
 Where x is the original value (input read by ADC or output set by user), result is the resulting value (input returned to user or output set by DAC), and A and B are the calibration factors. The factors are floats.
 
 ## Setting up the Calibration
+### Input Calibration
 <b><i>To set the input calibration:</i><br>
 	SET CAL AIch A B<br>
-
-<b><i>To set the output calibration:</i><br>
-	SET CAL AOch A B<br>
 
 <b><i>To get the input calibration:</i><br>
 	GET CAL AIch<br>
 <b><i>The microcontroller will return:</i><br>
 	CAL AIch A B<br>
+
+<b>ch</b> is the channel <br>
+<b>A</b> and <b>B</b> are the calibration values.
+
+### Output Calibration
+<b><i>To set the output calibration:</i><br>
+	SET CAL AOch A B<br>
 
 <b><i>To get the output calibration:</i><br>
 	GET CAL AOch A B<br>
