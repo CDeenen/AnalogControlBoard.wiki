@@ -1,6 +1,7 @@
 # Introduction
 
 # Overview of the ACB
+[Specs of the Analog Control Board](https://github.com/CDeenen/AnalogControlBoard/wiki/Specs)
 
 # Communicating with the ACB
 
