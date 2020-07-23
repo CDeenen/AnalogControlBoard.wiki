@@ -7,6 +7,7 @@ Calibration follows the following formula:<br>
 <b>result = Ax + B</b><br>
 Where x is the original value (input read by ADC or output set by user), result is the resulting value (input returned to user or output set by DAC), and A and B are the calibration factors. The factors are floats.
 
+## Setting up the Calibration
 <b><i>To set the input calibration:</i><br>
 	SET CAL AIch A B<br>
 
