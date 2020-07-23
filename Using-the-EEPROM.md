@@ -1,6 +1,7 @@
 EEPROM (electrically erasable programmable read-only memory) is a type of non-volatile memory, that in the ACB is used to store all the settings.
 The ACB can take a ‘snapshot’ of all current settings, and apply these settings every time the ACB is powered up. So if, for instance, AO0 is at 10V at the moment the EEPROM is saved, AO0 will be 10V whenever you start up the ACB.
 
+## Writing and Reading the EEPROM
 <b><i>All settings can be saved to EEPROM using:</i><br>
 	SET EEPROM SAVE<br>
 
