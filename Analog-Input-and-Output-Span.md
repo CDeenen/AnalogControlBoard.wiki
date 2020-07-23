@@ -1,5 +1,6 @@
 The span of a DAC or ADC determines the minimum and maximum potentials that can be read or set. It defaults to their maximum value of ±10V, and can be reduced to ±5V or ±2.5V for the analog inputs and ±5V, ±2.5V, 0-5V and 0-10V for the analog outputs. Lowering the span increases the resolution, because the full 16 bits can then be utilized on a smaller range.
 
+## Setting up the Input and Output Span
 <b><i>The input span can be set using:</i><br>
 	SET SPAN AIch n<br>
 
