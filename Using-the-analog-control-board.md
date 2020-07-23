@@ -13,6 +13,9 @@
 [Setting the analog input and output calibration factors](https://github.com/CDeenen/AnalogControlBoard/wiki/Analog-Input-and-Output-Calibration)<br>
 [Setting up analog channel summation](https://github.com/CDeenen/AnalogControlBoard/wiki/Summing-Analog-Channels)<br>
 [Setting up the multi update function](https://github.com/CDeenen/AnalogControlBoard/wiki/Multi-Update)<br>
+[Setting digital pinmodes](https://github.com/CDeenen/AnalogControlBoard/wiki/Digital-Pinmodes)<br>
+[Using interrupts](https://github.com/CDeenen/AnalogControlBoard/wiki/Interrupts)<br>
+[Using the emergency stop](https://github.com/CDeenen/AnalogControlBoard/wiki/Emergency-Stop)<br>
 
 # Reading and Writing Data
 
