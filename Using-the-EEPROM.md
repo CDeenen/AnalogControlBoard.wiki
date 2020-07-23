@@ -14,13 +14,14 @@ The default settings are:
 
 | Setting  | Default |
 | -------------         | -------------|
-| Baud rate	        | 115200       | 
-| Input oversampling	| Off          | 
+| Baud rate	        | 115200       |  
 | Input span	        | ±10V         | 
+| Input calibration	| a=1, b=1, c=0| 
+| Input oversampling	| Off          |
 | Output span	        | ±10V         | 
 | Startup output	| 0V           | 
-| Input calibration	| a=1, b=1, c=0| 
 | Output calibration	| a=1, b=1, c=0| 
 | Digital pins	        | Output, LOW  | 
-| Auto update	        | Off          | 
+| Analog Summing        | Off          |
+| Multi update	        | Off          | 
 | Emergency stop	| Off          | 
