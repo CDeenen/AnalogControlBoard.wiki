@@ -1,5 +1,6 @@
 The analog inputs can be oversampled, which means that multiple samples will be taken and averaged within the hardware. This will decrease the sample rate, but can increase the signal-to-noise ratio. The oversampling rate is set for all channels. Setting the oversampling to 128 increases the measure time by approximately 120 µs, so in most cases oversampling can be used without problems.
 
+## Setting up the Oversampling Rate
 <b><i>The oversampling rate can be set using:</i><br>
 	SET OVERS n<br>
 
